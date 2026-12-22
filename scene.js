@@ -60,8 +60,9 @@ const PROJECTS = [
     { name: 'Personal Finance Tracker', tags: 'React · Claude API · Supabase', year: '2026',
       desc: 'A finance tracker where a team of Claude agents reads your bank statements, checks the numbers add up and sums up your month.',
       links: { live: 'https://finance-tracker-1k3.pages.dev', code: 'https://github.com/yipingsh/finance-tracker' } },
-    { name: 'Coming soon', tags: 'In progress',
-      desc: 'A new project is on the way.' },
+    { name: 'Undercover', tags: 'JavaScript · HTML · CSS', year: '2026',
+      desc: 'A pass-the-phone party game for friends in the same room: everyone gets a secret word, one player gets a slightly different one, and the group gives clues and votes to find the impostor.',
+      links: { live: 'https://undercover-irl.vercel.app' } },
     { name: 'Coming soon', tags: 'In progress',
       desc: 'A new project is on the way.' }
 ];

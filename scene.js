@@ -57,14 +57,15 @@ let T = THEMES[themeKey];
 
 // ── PROJECTS (shown on the laptop + side panel) ─────────────
 const PROJECTS = [
-    { name: 'Personal Finance Tracker', tags: 'React · Claude API · Supabase', year: '2026',
-      desc: 'A finance tracker where a team of Claude agents reads your bank statements, checks the numbers add up and sums up your month.',
-      links: { live: 'https://finance-tracker-1k3.pages.dev', code: 'https://github.com/yipingsh/finance-tracker' } },
+    { name: 'jiowhere', tags: 'JavaScript · Canvas · OneMap API', year: '2026',
+      desc: 'Built to settle the "so where should we meet?" debate. Add where everyone\'s coming from, watch the routes find each other across Singapore, and get a station to meet at.',
+      links: { live: 'https://jiowhere.vercel.app', code: 'https://github.com/yipingsh/jiowhere' } },
     { name: 'Undercover', tags: 'JavaScript · HTML · CSS', year: '2026',
       desc: 'A free, browser-based take on a game night favourite, built around how my friends and I like to play, with no features locked behind a paywall.',
       links: { live: 'https://undercover-irl.vercel.app' } },
-    { name: 'Coming soon', tags: 'In progress',
-      desc: 'A new project is on the way.' }
+    { name: 'Personal Finance Tracker', tags: 'React · Claude API · Supabase', year: '2026',
+      desc: 'A finance tracker where a team of Claude agents reads your bank statements, checks the numbers add up and sums up your month.',
+      links: { live: 'https://finance-tracker-1k3.pages.dev', code: 'https://github.com/yipingsh/finance-tracker' } }
 ];
 let activeProject = 0;
 

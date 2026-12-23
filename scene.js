@@ -57,7 +57,7 @@ let T = THEMES[themeKey];
 
 // ── PROJECTS (shown on the laptop + side panel) ─────────────
 const PROJECTS = [
-    { name: 'jiowhere', tags: 'JavaScript · Canvas · OneMap API', year: '2026',
+    { name: 'Jiowhere', tags: 'JavaScript · Canvas · OneMap API', year: '2026',
       desc: 'Built to settle the "so where should we meet?" debate. Add where everyone\'s coming from, watch the routes find each other across Singapore, and get a station to meet at.',
       links: { live: 'https://jiowhere.vercel.app', code: 'https://github.com/yipingsh/jiowhere' } },
     { name: 'Undercover', tags: 'JavaScript · HTML · CSS', year: '2026',

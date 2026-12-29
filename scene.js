@@ -1156,8 +1156,6 @@ const panels = [...document.querySelectorAll('.panel[data-stop]')];
 const navItems = [...document.querySelectorAll('.nav-item[data-go]')];
 let lastNavStop = -1;
 const list = document.getElementById('project-list');
-const toast = document.getElementById('toast');
-let toastTimer;
 
 PROJECTS.forEach((p, i) => {
     const li = document.createElement('li');
@@ -1171,13 +1169,6 @@ function renderList() {
     list.querySelectorAll('button').forEach((btn, i) => btn.classList.toggle('active', i === activeProject));
 }
 renderList();
-
-document.getElementById('resume-btn').addEventListener('click', () => {
-    toast.textContent = 'My CV is still being finalised. Check back soon!';
-    toast.classList.add('show');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
-});
 
 document.getElementById('theme-btn').addEventListener('click', () => {
     const from = T;

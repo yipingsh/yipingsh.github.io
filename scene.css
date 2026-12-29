@@ -361,7 +361,6 @@ a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !im
 }
 .panel-links a:hover { color: var(--heading); border-color: rgba(127, 127, 127, 0.45); background: rgba(127, 127, 127, 0.08); }
 
-.panel-body section + section { margin-top: 1.4rem; }
 .entry { padding: 0.9rem 0; border-top: 1px solid var(--border); }
 .entry:first-of-type { border-top: none; padding-top: 0.2rem; }
 .entry-date {
